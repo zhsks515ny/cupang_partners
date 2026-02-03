@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(python:*)",
+      "WebFetch(domain:developers.coupangcorp.com)",
+      "WebFetch(domain:codedosa.com)"
+    ]
+  }
+}
